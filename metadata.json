@@ -1,0 +1,10 @@
+{
+  "name": "Ekonomi Tingkatan 4 - versi 1",
+  "description": "Aplikasi Pembelajaran Interaktif KSSM Ekonomi Tingkatan 4 dengan Cikgu Digital, Simulator Graf & Papan Putih Visual.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
